@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="google-site-verification" content="ptJ6LRwwZnfIHp9Qm1EiEHPlvMBNpMrbtDYfdLjOK84">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Guilty Parties Publishers | Crime &amp; YA Thrillers</title>
+<meta name="description" content="Crime, dystopian fiction, YA thrillers and monster romance from Mark Brandstetter, Ambrosia Key and Zephyr Knight. Buy them on Amazon.">
+<link rel="canonical" href="https://guiltypartiespublishers.eicp.io/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://guiltypartiespublishers.eicp.io/">
+<meta property="og:title" content="The Guilty Parties Publishers">
+<meta property="og:description" content="Everybody in these books is guilty of something. Pick your suspect.">
+<meta property="og:image" content="https://guiltypartiespublishers.eicp.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#060606">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Bodoni+Moda:opsz,wght@6..96,700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#060606; --ink:#f4f2ee; --grey:#77777a; --dim:#8d8d92; --line:#1e1e21; --hot:#ff6a1a; --hot2:#ff9a4d; }
+  * { box-sizing:border-box; margin:0; }
+  html { scroll-snap-type:y proximity; scroll-behavior:smooth; background:var(--bg); }
+  body { background:var(--bg); color:var(--ink); font:400 16px/1.6 Inter,system-ui,sans-serif; overflow-x:hidden; -webkit-font-smoothing:antialiased; }
+  a { color:inherit; text-decoration:none; }
+  .mono { font-family:"JetBrains Mono",ui-monospace,monospace; font-size:11px; letter-spacing:.04em; text-transform:none; }
+  .display { font-family:Anton,Impact,sans-serif; text-transform:uppercase; line-height:.9; letter-spacing:.01em; }
+  .hot { color:var(--hot); }
+
+  nav { position:fixed; inset:0 0 auto 0; z-index:20; display:flex; align-items:center; gap:48px; padding:18px 36px; background:linear-gradient(180deg, rgba(6,6,6,.92), rgba(6,6,6,0)); }
+  .logo { display:flex; align-items:center; gap:10px; font-family:Anton,sans-serif; font-size:17px; line-height:1; letter-spacing:.05em; white-space:nowrap; }
+  .logo i { display:flex; align-items:flex-start; font:700 36px/1 "Bodoni Moda",Didot,serif; font-style:normal; color:var(--hot); letter-spacing:0; }
+  .logo i b { font-weight:700; display:block; }
+  .logo i b + b { margin-left:-.2em; translate:0 .14em; }
+  .logo .rule { width:1px; height:34px; background:#6a6a70; margin:0 6px 0 4px; }
+  nav ul { flex:1; display:flex; justify-content:space-evenly; list-style:none; padding:0; font-size:13px; font-weight:500; }
+  nav ul a:hover, nav ul a.on { color:var(--hot); }
+  .navcta { font-size:12px; font-weight:600; border:1px solid var(--ink); border-radius:999px; padding:8px 16px; }
+
+  section { position:relative; min-height:100vh; min-height:100svh; scroll-snap-align:start; display:grid; place-items:center; overflow:hidden; padding:96px 36px 56px; }
+  section + section { border-top:1px solid var(--line); }
+
+  /* floating book */
+  .book3d { position:relative; display:block; width:var(--w); aspect-ratio:5/8; flex:none; border-radius:4px 10px 10px 4px;
+    background:#111; border:1px solid #3b3b41; box-shadow:0 0 0 1px rgba(255,106,26,.25), 0 40px 90px rgba(0,0,0,.7), 0 14px 36px rgba(0,0,0,.55);
+    transform:perspective(1200px) rotateY(calc(-16deg + var(--mx,0deg))) rotateX(calc(5deg + var(--my,0deg)));
+    animation:float 6s ease-in-out infinite; overflow:hidden; cursor:pointer; }
+  .book3d img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; opacity:0; transition:opacity .9s ease; }
+  .book3d img.on { opacity:1; }
+  .book3d::before { content:""; position:absolute; inset:0; z-index:2; pointer-events:none; background:
+    linear-gradient(90deg, rgba(0,0,0,.45) 0%, rgba(255,255,255,.12) 2.5%, rgba(0,0,0,0) 6%),
+    linear-gradient(115deg, rgba(255,255,255,.12) 0%, rgba(255,255,255,0) 40%); }
+  /* hardcover */
+  .book3d.hc { overflow:visible; border-radius:3px 6px 6px 3px; background:#1a1410; padding:0; border:0;
+    box-shadow:0 0 0 1px rgba(255,106,26,.18), 18px 30px 60px rgba(0,0,0,.75), 0 14px 36px rgba(0,0,0,.55); }
+  .book3d.hc img { border-radius:2px 5px 5px 2px; inset:0; }
+  .book3d.hc::before { z-index:3; border-radius:2px 5px 5px 2px; background:
+    linear-gradient(90deg, rgba(0,0,0,.65) 0%, rgba(255,255,255,.16) 1.6%, rgba(0,0,0,.35) 3.2%, rgba(0,0,0,0) 7%),
+    linear-gradient(115deg, rgba(255,255,255,.14) 0%, rgba(255,255,255,0) 42%); }
+  .book3d.hc::after { content:""; position:absolute; top:1.2%; bottom:1.2%; right:-3.2%; width:3.4%; z-index:1;
+    background:repeating-linear-gradient(90deg,#e9e3d6 0 1px,#bfb7a6 1px 2px); border-radius:0 3px 3px 0;
+    transform:skewY(-8deg); transform-origin:left; box-shadow:inset -2px 0 4px rgba(0,0,0,.35); }
+  .book3d .rec { position:absolute; right:6%; top:3%; z-index:3; color:var(--hot); font-size:11px; text-shadow:0 0 6px #000; }
+  @keyframes float { 0%,100% { translate:0 -2%; } 50% { translate:0 3%; } }
+
+  /* hero */
+  .hero-word { color:var(--ink); text-align:center; display:grid; justify-items:center; font-weight:400; }
+  .hero-word span { display:block; white-space:nowrap; }
+  .hero-word .eb { color:var(--hot); font-size:clamp(12px,1.1vw,16px); letter-spacing:.6em; padding-left:.6em; margin-bottom:.8vh; }
+  .hero-word .big { font-size:var(--fs,22vh); line-height:.86; letter-spacing:0; position:relative; }
+  .hero-word .big.g { font-size:calc(var(--fs,22vh) * .9); color:transparent; -webkit-text-stroke:1.5px var(--hot); z-index:0; }
+  .hero-word .big.p { color:var(--ink); margin-top:-.2em; z-index:1; }
+  .hero-word .pubw { display:flex; align-items:center; gap:.9em; font:500 calc(var(--fs,22vh) * .13)/1 Inter,sans-serif; letter-spacing:.55em; text-transform:uppercase; color:#b9b9bd; margin-top:2.2vh; }
+  .hero-word .pubw i { font-style:normal; padding-left:.55em; }
+  .hero-word .pubw::before, .hero-word .pubw::after { content:""; width:calc(var(--fs,22vh) * .32); height:1px; background:#5a5a5f; }
+  .hero-word .gen { color:var(--dim); font-size:11px; margin-top:2vh; letter-spacing:.3em; }
+  
+  .hero-stack { display:grid; place-items:center; width:100%; margin-top:-5vh; }
+  .hero-stack > * { grid-area:1 / 1; }
+  .hero-stack .book3d { z-index:2; opacity:.84; --w:min(19vw, 36vh, 270px); }
+  .chip { position:absolute; left:36px; top:92px; display:flex; align-items:center; gap:12px; font-size:12px; line-height:1.3; color:#cfcfd2; }
+  .chip b { width:38px; height:38px; border-radius:50%; border:1px solid #55555a; display:grid; place-items:center; font-size:11px; }
+  .stat { position:absolute; left:36px; bottom:40px; }
+  .stat strong { display:block; font:500 clamp(30px,3.6vw,46px)/1 Inter,sans-serif; color:var(--hot); letter-spacing:-.01em; }
+  .stat span { color:var(--dim); margin-top:10px; display:block; }
+  .btn { display:inline-block; white-space:nowrap; background:var(--hot); color:#140700; font-weight:700; font-size:12px; letter-spacing:.02em; text-transform:none; padding:17px 38px; box-shadow:0 14px 36px rgba(0,0,0,.55); transition:transform .2s, box-shadow .2s; border:0; cursor:pointer; font-family:Inter,sans-serif; }
+  .btn:hover { transform:translateY(-2px); box-shadow:0 14px 36px rgba(0,0,0,.55); }
+  .btn.white { background:var(--ink); color:#000; box-shadow:none; }
+  .btn.ghost { background:none; color:var(--ink); border:1px solid #55555a; box-shadow:none; }
+  .btn.ghost:hover { border-color:var(--hot); color:var(--hot); }
+  .hero-cta { position:absolute; left:50%; bottom:40px; translate:-50% 0; }
+  .arrows { position:absolute; right:36px; bottom:40px; display:flex; gap:10px; }
+  .arrows button { width:44px; height:44px; border-radius:50%; border:1px solid #3a3a3f; display:grid; place-items:center; color:#bbb; background:none; font-size:16px; cursor:pointer; }
+  .arrows button:hover { border-color:var(--hot); color:var(--hot); }
+  .side { position:absolute; right:22px; top:50%; writing-mode:vertical-rl; color:var(--hot); font-size:11px; }
+  .dot { position:absolute; right:44px; top:22%; width:18px; height:18px; border-radius:50%; background:#8a8a8e; }
+  .now { display:none; }
+  .now .mono { color:var(--dim); font-size:11px; }
+  .now strong { display:block; font-family:Anton,sans-serif; font-weight:400; text-transform:uppercase; font-size:22px; line-height:1.05; margin-top:6px; }
+
+  /* podium */
+  .stage { display:grid; justify-items:center; width:100%; }
+  .stage h2 { font-size:clamp(78px,14.5vw,224px); text-align:center; }
+  #featured .podium-wrap { margin-top:3vh; --w:clamp(190px,min(22vw,31vh),330px); }
+  #featured .podium { margin-top:56px; }
+  #featured { align-items:start; padding-top:84px; }
+  #featured .stage { margin-top:0; }
+  #featured .stage h2 { margin-top:-2vh; }
+  #featured .stage > .mono { margin-bottom:22px; position:relative; z-index:5; color:var(--hot); }
+  .stage .mono { color:var(--dim); margin-bottom:14px; }
+  .podium-wrap { position:relative; margin-top:3vh; display:grid; justify-items:center; --w:clamp(170px,17vw,250px); }
+  .podium { position:relative; width:clamp(300px,46vw,640px); height:clamp(150px,22vw,300px); margin-top:26px; }
+  .podium i { position:absolute; left:50%; translate:-50% 0; border-radius:50%; }
+  .p1 { top:0; width:46%; height:30%; background:linear-gradient(#2a2a2d,#0c0c0d); z-index:3; }
+  .p1::after { content:""; position:absolute; inset:0 0 34% 0; border-radius:50%; background:radial-gradient(ellipse at center,#9a9a9e 0%,#4a4a4f 55%,#232326 100%); border:3px solid #e9e9ea; }
+  .p2 { top:26%; width:78%; height:44%; background:linear-gradient(#1f1f22,#0a0a0b); z-index:2; }
+  .p2::after { content:""; position:absolute; inset:0 0 38% 0; border-radius:50%; background:radial-gradient(ellipse at center,#3c3c40,#18181a); }
+  .p3 { top:58%; width:118%; height:70%; background:radial-gradient(ellipse at 50% 20%,#2e2e31,#0a0a0b 70%); z-index:1; }
+  .podium-wrap .book3d { margin-bottom:-6%; z-index:4; }
+  .note { position:absolute; top:46%; max-width:290px; }
+  .note.l { left:7%; } .note.r { right:7%; text-align:right; }
+  .note .mono { color:var(--hot); font-size:11px; }
+  .note h3 { font-size:21px; font-weight:600; margin:6px 0 10px; padding-bottom:10px; border-bottom:1px solid #2c2c30; }
+  .note p { color:var(--dim); font-size:13.5px; }
+  .note h3.bold { font-family:Anton,sans-serif; font-weight:400; text-transform:uppercase; font-size:30px; line-height:1; letter-spacing:.01em; }
+
+  /* story */
+  .story { text-align:center; }
+  .pill { display:inline-block; border:1px solid var(--hot); color:var(--hot2); border-radius:999px; padding:7px 16px; margin-bottom:5vh; }
+  .ghost { font-size:clamp(70px,13vw,200px); color:transparent; -webkit-text-stroke:1px #2f2f33; }
+  .solid { font-size:clamp(78px,14.5vw,224px); margin-top:-.12em; position:relative; }
+  .solid em { font-style:normal; color:var(--hot); }
+  .strip { display:flex; justify-content:center; flex-wrap:wrap; gap:14px 44px; color:#b9b9bd; margin:6vh 0 5vh; padding:16px 0; border-block:1px solid var(--line); width:min(1100px,100%); }
+  .strip span::before { content:"■ "; color:var(--hot); }
+  .tri { position:absolute; width:0; height:0; border-style:solid; border-color:transparent transparent transparent var(--hot); opacity:.9; animation:drift 9s ease-in-out infinite; }
+  @keyframes drift { 0%,100% { translate:0 0; rotate:var(--r); } 50% { translate:14px -26px; rotate:calc(var(--r) + 40deg); } }
+
+  /* shelves */
+  .shelf { display:block; padding-top:120px; }
+  .head { display:flex; justify-content:space-between; align-items:end; gap:24px; margin-bottom:40px; flex-wrap:wrap; }
+  .head h2 { font-size:clamp(54px,8vw,120px); margin-top:12px; }
+  .au { display:flex; align-items:flex-end; gap:clamp(16px,2vw,28px); margin-top:36px; }
+  .shelf > .head { margin-bottom:28px; }
+  .au img { width:clamp(110px,13vw,200px); aspect-ratio:1; object-fit:cover; flex:none; border:1px solid #29292d; }
+  .au h2 { margin-top:0; }
+  .head p { color:var(--dim); max-width:380px; font-size:14px; }
+  .shelf > .head, .shelf > .books { width:100%; max-width:1320px; margin-inline:auto; }
+  .books { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:18px; }
+  .book { position:relative; display:grid; grid-template-rows:auto 1fr; border:1px solid #29292d; background:linear-gradient(135deg,#131315,#0a0a0b); transition:border-color .2s, transform .2s; overflow:hidden; }
+  .book:hover { border-color:var(--hot); transform:translateY(-3px); }
+  .book .n { position:absolute; right:14px; top:8px; z-index:2; font-family:Anton,sans-serif; font-size:34px; color:rgba(255,255,255,.28); text-shadow:0 2px 10px rgba(0,0,0,.6); }
+  .book .cov { display:block; aspect-ratio:5/8; overflow:hidden; background:#0b0b0c; border-bottom:1px solid #29292d; }
+  .book .cov img { width:100%; height:100%; object-fit:cover; object-position:top; transition:transform .5s ease; display:block; }
+  .book:hover .cov img { transform:scale(1.04); }
+  .book .meta { display:flex; flex-direction:column; gap:6px; padding:18px 18px 16px; }
+  .book .lab { color:var(--hot2); font-size:11px; }
+  .book strong { font-family:Anton,sans-serif; font-weight:400; text-transform:uppercase; font-size:clamp(22px,2vw,30px); line-height:1.02; }
+  .book .sub { color:var(--dim); font-size:12.5px; }
+  .book .hook { color:#b4b4b8; font-size:13.5px; margin-top:4px; flex:1; }
+  .book .row2 { display:flex; justify-content:space-between; align-items:center; gap:10px; margin-top:10px; padding-top:12px; border-top:1px solid var(--line); }
+  .book .st { color:var(--dim); font-size:11px; }
+  .book .st.soon { color:var(--hot); }
+  .book .more { color:var(--hot); font-size:11px; }
+
+  .marq { margin:44px -36px 0; overflow:hidden; border-block:1px solid var(--line); padding:18px 0; white-space:normal; }
+  .marq div { display:flex; flex-wrap:wrap; justify-content:center; gap:4px 0; font-family:Anton,sans-serif; text-transform:none; font-size:clamp(26px,3.4vw,46px); color:#8a8a8e; }
+  .marq b { color:var(--hot); font-weight:400; padding:0 .5em; }
+  @keyframes slide { to { transform:translateX(-50%); } }
+
+  /* book panel */
+  .lb { position:fixed; inset:0; z-index:50; background:rgba(0,0,0,.92); display:none; place-items:center; padding:60px 20px 20px; overflow:auto; }
+  .lb.on { display:grid; }
+  .lb .box { width:min(1040px,100%); display:grid; grid-template-columns:minmax(200px,340px) 1fr; gap:40px; align-items:start; }
+  .lb .bar { position:fixed; top:18px; right:20px; }
+  .lb button.x { background:none; border:1px solid #55555a; color:var(--ink); border-radius:999px; padding:8px 16px; font:600 12px Inter,sans-serif; cursor:pointer; }
+  .lb button.x:hover { border-color:var(--hot); color:var(--hot); }
+  .lb .pic img { width:100%; display:block; border:1px solid #2a2a2e; box-shadow:0 30px 80px rgba(0,0,0,.6), 0 14px 36px rgba(0,0,0,.55); }
+  .lb .txt .mono { color:var(--hot2); font-size:11px; }
+  .lb h3 { font-family:Anton,sans-serif; font-weight:400; text-transform:uppercase; font-size:clamp(40px,5vw,72px); line-height:.95; margin:10px 0 6px; }
+  .lb .by { color:var(--dim); font-size:14px; }
+  .lb .tg { color:var(--hot); margin:18px 0 14px; font-size:11px; }
+  .lb .txt p.d { color:#c9c9cc; font-size:15px; margin-bottom:12px; max-width:620px; }
+  .lb .nt { color:var(--dim); font-size:12.5px; border-top:1px solid var(--line); padding-top:12px; margin-top:16px; }
+  .lb .fm { color:var(--dim); margin:16px 0 20px; font-size:11px; }
+
+  /* contact */
+  .contact { text-align:center; }
+  .contact h2 { font-size:clamp(70px,15vw,240px); color:var(--grey); }
+  .contact h2 em { font-style:normal; color:var(--ink); }
+  .contact p { color:var(--dim); margin:22px auto 34px; max-width:500px; }
+  .row { display:flex; gap:14px; justify-content:center; flex-wrap:wrap; }
+  footer { position:absolute; bottom:22px; left:36px; right:36px; display:flex; justify-content:space-between; color:var(--dim); gap:12px; }
+
+  .js .reveal { translate:0 28px; transition:translate .8s ease; }
+  .in .reveal { translate:0 0; }
+  a:focus-visible, button:focus-visible { outline:2px solid var(--hot); outline-offset:3px; }
+  .menu { display:none; background:none; border:1px solid var(--ink); color:var(--ink); border-radius:999px; padding:8px 14px; font:600 12px Inter,sans-serif; cursor:pointer; }
+  .book .meta { position:relative; }
+  .book .n { top:12px; right:16px; font-size:26px; color:var(--dim); text-shadow:none; }
+  .book .buy { color:#140700; background:var(--hot); padding:7px 12px; font-size:11px; white-space:nowrap; }
+  .book .buy:hover { background:var(--hot2); }
+  .book .links { display:flex; gap:12px; align-items:center; }
+  @media (min-width:821px) {
+    .hero-stack { grid-template-columns:auto auto; justify-content:center; align-items:center; gap:4vw; }
+    .hero-stack > * { grid-area:auto; }
+    .hero-stack .book3d { opacity:1; }
+  }
+  .in .reveal:nth-child(2) { transition-delay:.12s; } .in .reveal:nth-child(3) { transition-delay:.24s; }
+
+  @media (max-width:980px) { nav ul { gap:18px; } }
+  @media (max-width:820px) {
+    nav { padding:16px; } nav ul { display:none; } .logo span { font-size:14px; }
+    .menu { display:block; margin-left:auto; }
+    nav.open { background:rgba(6,6,6,.97); flex-wrap:wrap; gap:0; }
+    nav.open ul { display:flex; flex-direction:column; gap:18px; width:100%; order:3; padding:22px 4px 10px; font-size:17px; }
+    .socials { display:none; }
+    nav.open ~ .socials { position:fixed; display:flex; flex-direction:row; justify-content:center; top:auto; bottom:28px; left:16px; right:16px; z-index:22; }
+    .hero-stack { grid-template-rows:auto auto; gap:3vh; margin-top:0; }
+    .hero-stack > * { grid-area:auto; }
+    .hero-stack .book3d { opacity:1; }
+    #top .stat { bottom:104px; }
+    section:not(#top):not(#contact):not(#catalog-strip) { min-height:auto; }
+    section { padding:84px 16px 48px; }
+    .chip, .dot, .side, .arrows, .now { display:none; }
+    .hero-stack .book3d { --w:30vw; } .hero-word .gen { font-size:11px; letter-spacing:.16em; } .hero-word .pubw::before, .hero-word .pubw::after { width:calc(var(--fs,22vh) * .3); } #top .stat { bottom:40px; } #top .stat strong { font-size:26px; } .au img { width:24vw; } .au h2 { font-size:10.8vw; } 
+    .stat { left:16px; right:16px; bottom:112px; } .hero-cta { bottom:32px; }
+    .note { position:static; max-width:none; text-align:left !important; margin-top:22px; width:100%; }
+    .stage { justify-items:stretch; } .podium-wrap { justify-self:center; --w:40vw; }
+    .books { grid-template-columns:1fr 1fr; gap:12px; } .book .hook { display:none; } .book .meta { padding:12px; }
+    .marq { margin-inline:-16px; }
+    .lb .box { grid-template-columns:1fr; gap:22px; } .lb .pic { max-width:220px; }
+    footer { left:16px; right:16px; flex-direction:column; align-items:center; }
+  }
+  @media (prefers-reduced-motion:reduce) { .book3d, .tri, .marq div { animation:none; } .js .reveal { translate:0 0; transition:none; } html { scroll-behavior:auto; } }
+
+  /* socials */
+  .socials { position:absolute; right:22px; top:76px; z-index:21; display:flex; flex-direction:column; gap:10px; }
+  .socials a { width:38px; height:38px; border-radius:50%; border:1px solid #3a3a3f; display:grid; place-items:center; color:var(--ink); background:rgba(6,6,6,.55); backdrop-filter:blur(6px); transition:border-color .2s, color .2s, background .2s, transform .2s; }
+  .socials a:hover, .socials a:focus-visible { border-color:var(--hot); color:#140700; background:var(--hot); transform:translateY(-1px); }
+  .socials svg { width:16px; height:16px; fill:currentColor; }
+  #top .dot { display:none; }
+  /* trailer */
+  .trailer { width:min(960px,100%); margin:0 auto 5vh; }
+  .trailer .fr { position:relative; aspect-ratio:16/9; background:#000; border:1px solid #2a2a2e; box-shadow:0 30px 80px rgba(0,0,0,.6), 0 14px 36px rgba(0,0,0,.55); overflow:hidden; }
+  .trailer video { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; display:block; background:#000; }
+  .trailer .cap { display:flex; justify-content:space-between; gap:12px; margin-top:12px; color:var(--dim); font-size:11px; }
+  .trailer .cap b { color:var(--hot); font-weight:500; }
+  @media (max-width:820px) { .socials { right:12px; top:64px; gap:8px; } .socials a { width:34px; height:34px; } .socials svg { width:14px; height:14px; } }
+
+  .trailer iframe { position:absolute; inset:0; width:100%; height:100%; border:0; background:#000; }
+  .trailer .tabs { display:flex; flex-wrap:wrap; justify-content:center; gap:10px; margin-top:16px; }
+  .trailer .tabs[hidden] { display:none; }
+  .trailer .tabs button { font:inherit; font-size:11px; letter-spacing:.04em; text-transform:none; color:var(--dim); background:none; border:1px solid #3a3a3f; border-radius:999px; padding:9px 16px; cursor:pointer; }
+  .trailer .tabs button:hover { color:var(--ink); border-color:var(--hot); }
+  .trailer .tabs button.on { color:#140700; background:var(--hot); border-color:var(--hot); }
+  @media (max-width:820px) {
+    .socials { display:none; }
+    nav.open ~ .socials { position:fixed; display:flex; flex-direction:row; justify-content:center; top:auto; bottom:28px; left:16px; right:16px; z-index:22; }
+    #top .stat { bottom:100px; }
+    #top .hero-cta { bottom:28px; }
+    .hero-stack { margin-top:-6vh; } .hero-stack .book3d { --w:25vw; }
+  }
+  .book .row2 { flex-direction:column; align-items:flex-start; gap:10px; }
+  .book .more, .book .st { white-space:nowrap; }
+  @media (max-width:820px) {
+    .podium { margin-bottom:16vw; }
+    #reel, #featured { overflow:visible; padding-bottom:72px; }
+    .note { position:relative; z-index:2; left:auto !important; right:auto !important; }
+    .book .n { font-size:20px; top:10px; right:10px; }
+    .book .lab { padding-right:26px; }
+    .book .links { flex-wrap:wrap; gap:8px 12px; }
+  }
+  p { text-wrap:pretty; }
+  /* hero foot: Explore + Buy never overlap */
+  .hero-foot { position:absolute; left:36px; right:36px; bottom:40px; z-index:3; display:grid; grid-template-columns:minmax(max-content,1fr) auto minmax(0,1fr); align-items:end; gap:24px; }
+  .hero-foot .stat, #top .hero-foot .stat { position:static; }
+  .hero-foot .hero-cta, #top .hero-foot .hero-cta { position:static; translate:none; }
+  .hero-foot .hero-cta[hidden] { display:none; }
+  nav ul { white-space:nowrap; }
+  .book .meta { min-width:0; }
+  .book .links { flex-wrap:wrap; gap:8px 12px; }
+  @media (max-width:1180px) { .books { grid-template-columns:repeat(3,minmax(0,1fr)); } }
+  @media (max-width:980px) { .books { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+  @media (max-width:1100px) {
+    nav ul { display:none; }
+    .menu { display:block; margin-left:auto; }
+    nav.open { background:rgba(6,6,6,.97); flex-wrap:wrap; gap:0; }
+    nav.open ul { display:flex; flex-direction:column; gap:18px; width:100%; order:3; padding:22px 4px 10px; font-size:17px; justify-content:flex-start; }
+  }
+  .book .st { white-space:normal; }
+  @media (max-width:820px) {
+    #top { align-content:safe center; row-gap:5vh; padding-bottom:40px; }
+    #top .hero-stack .book3d { --w:min(25vw, 20vh); }
+    .hero-foot { position:relative; left:auto; right:auto; bottom:auto; width:100%; grid-template-columns:1fr; gap:18px; }
+    .hero-foot .hero-cta { justify-self:center; }
+  }
+  @media (max-width:430px) {
+    nav { gap:10px; } .logo { gap:8px; } .logo i { font-size:30px; } .logo span { font-size:12px; white-space:normal; line-height:1.1; }
+    .menu { flex:none; }
+  }
+  /* Buy button on the right side of the bottom row */
+  .hero-foot .hero-cta { grid-column:3; justify-self:end; white-space:normal; text-align:center; max-width:min(340px, 38vw); line-height:1.3; }
+  .hero-foot .hero-cta[hidden] { display:inline-block; visibility:hidden; }
+  @media (max-width:820px) { .hero-foot .hero-cta { grid-column:1; justify-self:end; max-width:min(340px, 86vw); } }
+  .btn.is-soon, .btn.is-soon:hover { cursor:default; transform:none; }
+  .book .buy.is-soon { cursor:default; }
+</style>
+</head>
+<body>
+<nav>
+  <a class="logo" href="#top"><i aria-hidden="true"><b>G</b><b>P</b></i><span class="rule"></span><span>THE GUILTY PARTIES PUBLISHERS</span></a>
+  <ul id="navlinks">
+    <li><a class="on" href="#top">Home</a></li>
+    <li><a href="#featured">Featured</a></li>
+    <li><a href="#mark-brandstetter">Mark Brandstetter</a></li>
+    <li><a href="#ambrosia-key">Ambrosia Key</a></li>
+    <li><a href="#zephyr-knight">Zephyr Knight</a></li>
+    <li><a href="mailto:theguiltypartiesllc@gmail.com">Contact</a></li>
+  </ul>
+  <button class="menu" aria-expanded="false" aria-controls="navlinks">Menu</button>
+</nav>
+<div class="socials" aria-label="Follow The Guilty Parties"><a href="https://x.com/theeguiltyparty" target="_blank" rel="noopener" aria-label="X @theeguiltyparty" title="X @theeguiltyparty"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a><a href="https://www.instagram.com/theawfuldodger/" target="_blank" rel="noopener" aria-label="Instagram @theawfuldodger" title="Instagram @theawfuldodger"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 1.2.1 1.8.2 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1 .4 2.2.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 1.2-.2 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1 .4-2.2.4-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-1.2-.1-1.8-.2-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8c.1-1.2.2-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2zm0 1.8c-3.1 0-3.5 0-4.7.1-1.1.1-1.7.2-2.1.4-.5.2-.9.4-1.2.8-.4.4-.6.7-.8 1.2-.2.4-.3 1-.4 2.1C2.7 8.5 2.7 8.9 2.7 12s0 3.5.1 4.7c.1 1.1.2 1.7.4 2.1.2.5.4.9.8 1.2.4.4.7.6 1.2.8.4.2 1 .3 2.1.4 1.2.1 1.6.1 4.7.1s3.5 0 4.7-.1c1.1-.1 1.7-.2 2.1-.4.5-.2.9-.4 1.2-.8.4-.4.6-.7.8-1.2.2-.4.3-1 .4-2.1.1-1.2.1-1.6.1-4.7s0-3.5-.1-4.7c-.1-1.1-.2-1.7-.4-2.1-.2-.5-.4-.9-.8-1.2-.4-.4-.7-.6-1.2-.8-.4-.2-1-.3-2.1-.4C15.5 4 15.1 4 12 4zm0 3.1a4.9 4.9 0 1 1 0 9.8 4.9 4.9 0 0 1 0-9.8zm0 8.1a3.2 3.2 0 1 0 0-6.4 3.2 3.2 0 0 0 0 6.4zm6.2-8.3a1.15 1.15 0 1 1-2.3 0 1.15 1.15 0 0 1 2.3 0z"/></svg></a><a href="https://www.tiktok.com/@theguiltyparties" target="_blank" rel="noopener" aria-label="TikTok @theguiltyparties" title="TikTok @theguiltyparties"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.6 2h-3.4v13.4a2.9 2.9 0 1 1-2.9-2.9c.3 0 .6 0 .9.1V9.1a6.4 6.4 0 1 0 5.4 6.3V8.6a8.1 8.1 0 0 0 4.7 1.5V6.7a4.7 4.7 0 0 1-4.7-4.7z"/></svg></a><a href="https://www.youtube.com/@theeguiltyparties" target="_blank" rel="noopener" aria-label="YouTube @theeguiltyparties" title="YouTube @theeguiltyparties"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.75 15.02V8.98L15.5 12z"/></svg></a></div>
+
+<section id="top" class="in">
+  <span class="dot"></span>
+  <span class="side mono">Scroll</span>
+  <div class="now"><span class="mono">● Now showing</span><strong id="nowt">LORDS</strong></div>
+  <div class="hero-stack">
+    <h1 class="hero-word"><span class="eb mono" style="text-transform:uppercase">The</span> <span class="big g display">Guilty</span> <span class="big p display">Parties</span> <span class="pubw"><i>Publishers</i></span></h1>
+    <a class="book3d" id="hero" href="#featured" aria-label="Open the book"><img class="slide on" src="img/f36ebf12d0.webp" alt="LORDS cover" data-k="lords"><img class="slide" src="img/1484473c7c.webp" alt="The Face Rule cover" data-k="facerule"><img class="slide" src="img/b4eb07f08e.webp" alt="EAU DE SATYRE cover" data-k="satyre"><img class="slide" src="img/ba7cf20e20.webp" alt="The Girl in the Diary cover" data-k="diary"><img class="slide" src="img/72d8f46052.webp" alt="Clown Town cover" data-k="clowntown"><img class="slide" src="img/ffe6b75ead.webp" alt="The Frantic House cover" data-k="frantic"><img class="slide" src="img/dc4ca3948a.webp" alt="DARE.DEVIL cover" data-k="daredevil"><img class="slide" src="img/91d973405d.webp" alt="EAU DE RAPTOR cover" data-k="raptor"><img class="slide" src="img/54609d5f5c.webp" alt="The REM Extraction Clinic cover" data-k="rem"><img class="slide" src="img/40d89b128d.webp" alt="The Heartland Menagerie cover" data-k="heartland"></a>
+  </div>
+  <div class="hero-foot">
+  <a class="stat" href="#mark-brandstetter"><strong>Explore our books</strong><span class="mono">Crime · Fiction · YA thriller · Monster romance</span></a>
+  <a class="btn hero-cta" id="herobuy" href="https://www.amazon.com/dp/B0CKM3QRM3" target="_blank" rel="noopener">Buy LORDS on Amazon</a>
+  </div>
+</section>
+
+<section id="featured">
+  <div class="stage">
+    <h2 class="display reveal">LORDS</h2>
+    <div class="podium-wrap reveal">
+      <a class="book3d hc" href="#lords" data-b="lords" aria-label="Read about LORDS"><img class="on" src="img/f36ebf12d0.webp" alt="LORDS cover"></a>
+      <div class="podium"><i class="p1"></i><i class="p2"></i><i class="p3"></i></div>
+    </div>
+  </div>
+  <div class="note l"><h3>ONE SUMMER. ONE JOB.</h3><p>Brooklyn, 1996. A Coney Island crew, a heist that spirals out of control, and a night that starts sending the bill.</p></div>
+  <div class="note r"><h3 class="bold">The Heartland Menagerie</h3><p>The explosive new novel drops Nov 2027.</p></div>
+</section>
+
+<section id="story" class="story">
+  <span class="tri" style="left:9%;top:24%;border-width:14px 0 14px 24px;--r:12deg"></span>
+  <span class="tri" style="left:88%;top:62%;border-width:20px 0 20px 34px;--r:92deg;animation-delay:-3s"></span>
+  <span class="tri" style="left:12%;top:72%;border-width:9px 0 9px 16px;--r:-20deg;animation-delay:-5s"></span>
+  <span class="tri" style="left:84%;top:18%;border-width:7px 0 7px 12px;--r:150deg;border-left-color:#ffd3a8;animation-delay:-2s"></span>
+  <span class="tri" style="left:5%;top:48%;border-width:6px 0 6px 11px;--r:60deg;border-left-color:#ffd3a8;animation-delay:-6s"></span>
+  <div>
+    <span class="pill mono reveal">Everybody in these books is guilty of something</span>
+    <div class="ghost display reveal">Pick your</div>
+    <div class="solid display reveal">Suspect<em>.</em></div>
+    <div class="strip mono" style="margin-inline:auto"><span>Crime</span><span>Fiction</span><span>Dystopian</span><span>YA thriller</span><span>Monster romance</span></div>
+    <div class="trailer reveal"><div class="fr"><video id="tv" src="brand_film.mp4" poster="brand_poster.jpg" controls playsinline preload="metadata" aria-label="The Guilty Parties Publishers: brand film"></video><iframe id="tf" hidden allow="autoplay; fullscreen" allowfullscreen title="Book trailer"></iframe></div><div class="cap mono"><span><b>●</b> Now playing</span><span id="tlist">The Guilty Parties Publishers · 10 books, 3 authors</span></div><div class="tabs mono" id="ttabs" hidden><button data-d="1tRqzxEHdV_Ashw7_SZ8jYYbOIHSuMfRW" class="on">Brand film</button><button data-d="1Uzrdo3jZrtAg8x9LLCjqujA-JnHH3MsF">LORDS</button><button data-d="19izQ7DVfY7j8KTtI_33pRYtWSM8BLdhs">Clown Town</button><button data-d="1KBFwkIzcUFqeEmTCqJ_-FCGkURMfmxFQ">The Girl in the Diary</button><button data-d="1xIIH_wD8LlnjF5o1DQclRyds6W17KOve">EAU DE SATYRE</button></div></div>
+    <a class="btn white" href="#mark-brandstetter">Browse the catalog</a>
+  </div>
+</section>
+
+<section id="mark-brandstetter" class="shelf">
+  <div class="head">
+    <div><div class="au"><img src="img/a5d6d466b8.webp" alt="Mark Brandstetter"><h2 class="display">Mark<br>Brandstetter</h2></div></div>
+    <p>Rough crimes, dark comedy and sharp satire. Brooklyn kids who swear they&#x27;re untouchable, right up until they aren&#x27;t. And The Cardale Ordinances, a series that begins in a town tucked away from the world, where everyone paints the same face and nobody asks why. Until one girl does.</p>
+  </div>
+  <div class="books"><div class="book">
+  <a class="cov" href="#lords" data-b="lords" aria-label="Read about LORDS"><img src="img/f36ebf12d0.webp" alt="LORDS cover" loading="lazy"></a>
+  <span class="meta"><span class="mono lab">Crime · Dark comedy · Brooklyn 1996</span><strong>LORDS</strong><span class="sub">A Novel</span><span class="hook">Brooklyn, 1996. One summer. One job. Everything they think they own.</span>
+  <span class="row2"><span class="mono st">Available now</span><span class="links"><a class="mono more" href="#lords" data-b="lords">Read more</a><a class="mono buy" href="https://www.amazon.com/dp/B0CKM3QRM3" target="_blank" rel="noopener">Buy on Amazon</a></span></span></span>
+</div><div class="book">
+  <a class="cov" href="#clowntown" data-b="clowntown" aria-label="Read about Clown Town"><img src="img/72d8f46052.webp" alt="Clown Town cover" loading="lazy"></a>
+  <span class="meta"><span class="mono lab">Dystopian short story</span><strong>Clown Town</strong><span class="sub">The Cardale Ordinances · Origin Story</span><span class="hook">Same colors. Same grin. Same silence.</span>
+  <span class="row2"><span class="mono st">Second edition</span><span class="links"><a class="mono more" href="#clowntown" data-b="clowntown">Read more</a><a class="mono buy" href="https://www.amazon.com/dp/B0HS687HYF" target="_blank" rel="noopener">Buy on Amazon</a></span></span></span>
+</div><div class="book">
+  <a class="cov" href="#facerule" data-b="facerule" aria-label="Read about The Face Rule"><img src="img/1484473c7c.webp" alt="The Face Rule cover" loading="lazy"></a>
+  <span class="meta"><span class="mono lab">Literary dystopia</span><strong>The Face Rule</strong><span class="sub">The Cardale Ordinances · Book One</span><span class="hook">Jill Adebayo works in Narrative Integrity. When yesterday&#x27;s records disagree with today&#x27;s, she fixes yesterday.</span>
+  <span class="row2"><span class="mono st">Available now</span><span class="links"><a class="mono more" href="#facerule" data-b="facerule">Read more</a><a class="mono buy" href="https://www.amazon.com/dp/B0GCPWPV2S" target="_blank" rel="noopener">Buy on Amazon</a></span></span></span>
+</div><div class="book">
+  <a class="cov" href="#heartland" data-b="heartland" aria-label="Read about The Heartland Menagerie"><img src="img/40d89b128d.webp" alt="The Heartland Menagerie cover" loading="lazy"></a>
+  <span class="meta"><span class="mono lab">Coming November 2027</span><strong>The Heartland Menagerie</strong><span class="sub">A Novel</span><span class="hook">Pinkerton, 1989. A nobody vanishes from the Christmas Parade, and the town's outcasts put on the show of his life.</span>
+  <span class="row2"><span class="mono st soon"></span><span class="links"><a class="mono more" href="#heartland" data-b="heartland">Read more</a><span class="mono buy is-soon">Coming Soon</span></span></span></span>
+</div></div>
+</section>
+<section id="ambrosia-key" class="shelf">
+  <div class="head">
+    <div><div class="au"><img src="img/c0f4dac31a.webp" alt="Ambrosia Key"><h2 class="display">Ambrosia<br>Key</h2></div></div>
+    <p>Ambrosia Key writes young adult thrillers about loud kids in places that want them quiet.</p>
+  </div>
+  <div class="books"><div class="book">
+  <a class="cov" href="#frantic" data-b="frantic" aria-label="Read about The Frantic House"><img src="img/ffe6b75ead.webp" alt="The Frantic House cover" loading="lazy"></a>
+  <span class="meta"><span class="mono lab">YA horror thriller</span><strong>The Frantic House</strong><span class="sub">A Novel</span><span class="hook">At 3:47 AM, the boiler screams. By morning something in the pipes knows seventeen-year-old Lena Morrow&#x27;s name.</span>
+  <span class="row2"><span class="mono st">Available now</span><span class="links"><a class="mono more" href="#frantic" data-b="frantic">Read more</a><a class="mono buy" href="https://www.amazon.com/dp/B0G8YSHL8T" target="_blank" rel="noopener">Buy on Amazon</a></span></span></span>
+</div><div class="book">
+  <a class="cov" href="#daredevil" data-b="daredevil" aria-label="Read about DARE.DEVIL"><img src="img/dc4ca3948a.webp" alt="DARE.DEVIL cover" loading="lazy"></a>
+  <span class="meta"><span class="mono lab">YA thriller</span><strong>DARE.DEVIL</strong><span class="sub">A Thriller</span><span class="hook">I was fifteen the first time I asked someone to kill a man. I was seventeen the first time somebody answered.</span>
+  <span class="row2"><span class="mono st">Available now</span><span class="links"><a class="mono more" href="#daredevil" data-b="daredevil">Read more</a><a class="mono buy" href="https://www.amazon.com/dp/B0GPGWL2TQ" target="_blank" rel="noopener">Buy on Amazon</a></span></span></span>
+</div><div class="book">
+  <a class="cov" href="#diary" data-b="diary" aria-label="Read about The Girl in the Diary"><img src="img/ba7cf20e20.webp" alt="The Girl in the Diary cover" loading="lazy"></a>
+  <span class="meta"><span class="mono lab">YA crime thriller · Cold case</span><strong>The Girl in the Diary</strong><span class="sub">A Novel</span><span class="hook">She writes a question in the margin. In the morning, there&#x27;s an answer. In Maggie&#x27;s handwriting.</span>
+  <span class="row2"><span class="mono st">Available now</span><span class="links"><a class="mono more" href="#diary" data-b="diary">Read more</a><a class="mono buy" href="https://www.amazon.com/dp/B0G9B1YDTS" target="_blank" rel="noopener">Buy on Amazon</a></span></span></span>
+</div></div>
+</section>
+<section id="zephyr-knight" class="shelf">
+  <div class="head">
+    <div><div class="au"><img src="img/e1c1a481fa.webp" alt="Zephyr Knight"><h2 class="display">Zephyr<br>Knight</h2></div></div>
+    <p>Zephyr Knight writes monster romance at full heat. The Base Notes series, where every book is a fragrance and every hero is the secret ingredient, plus standalones like The REM Extraction Clinic.</p>
+  </div>
+  <div class="books"><div class="book">
+  <a class="cov" href="#satyre" data-b="satyre" aria-label="Read about EAU DE SATYRE"><img src="img/b4eb07f08e.webp" alt="EAU DE SATYRE cover" loading="lazy"></a>
+  <span class="meta"><span class="mono lab">Satyr monster romance · 18+</span><strong>EAU DE SATYRE</strong><span class="sub">Base Notes · Book One</span><span class="hook">The hottest cologne in New York sells out in minutes. Nobody can name its secret ingredient. Nell can.</span>
+  <span class="row2"><span class="mono st">Available now</span><span class="links"><a class="mono more" href="#satyre" data-b="satyre">Read more</a><a class="mono buy" href="https://www.amazon.com/dp/B0HPY57PSK" target="_blank" rel="noopener">Buy on Amazon</a></span></span></span>
+</div><div class="book">
+  <a class="cov" href="#raptor" data-b="raptor" aria-label="Read about EAU DE RAPTOR"><img src="img/91d973405d.webp" alt="EAU DE RAPTOR cover" loading="lazy"></a>
+  <span class="meta"><span class="mono lab">Raptor monster romance · 18+</span><strong>EAU DE RAPTOR</strong><span class="sub">Base Notes · Book Two</span><span class="hook">He can smell exactly how afraid she is. She stays anyway.</span>
+  <span class="row2"><span class="mono st soon">Pre-order · January 21, 2027</span><span class="links"><a class="mono more" href="#raptor" data-b="raptor">Read more</a><a class="mono buy" href="https://www.amazon.com/dp/B0HH8J647H" target="_blank" rel="noopener">Buy on Amazon</a></span></span></span>
+</div><div class="book">
+  <a class="cov" href="#rem" data-b="rem" aria-label="Read about The REM Extraction Clinic"><img src="img/54609d5f5c.webp" alt="The REM Extraction Clinic cover" loading="lazy"></a>
+  <span class="meta"><span class="mono lab">Demon romance · 18+</span><strong>The REM Extraction Clinic</strong><span class="sub">A Sleep Paralysis Demon Romance</span><span class="hook">Five thousand dollars for six hours on her back. She can&#x27;t move. He can.</span>
+  <span class="row2"><span class="mono st soon">Coming soon</span><span class="links"><a class="mono more" href="#rem" data-b="rem">Read more</a><span class="mono buy is-soon">Coming Soon</span></span></span></span>
+</div></div>
+</section>
+
+<section id="catalog-strip" class="shelf" style="min-height:auto;padding-top:56px;padding-bottom:56px">
+  <div class="marq" aria-hidden="true" style="margin-top:0"><div><span>LORDS</span><b>▶</b><span>Clown Town</span><b>▶</b><span>The Face Rule</span><b>▶</b><span>The Heartland Menagerie</span><b>▶</b><span>The Frantic House</span><b>▶</b><span>DARE.DEVIL</span><b>▶</b><span>The Girl in the Diary</span><b>▶</b><span>EAU DE SATYRE</span><b>▶</b><span>EAU DE RAPTOR</span><b>▶</b><span>The REM Extraction Clinic</span></div></div>
+</section>
+
+<section id="contact" class="contact">
+  <div>
+    <h2 class="display">Get <em>guilty</em></h2>
+    <p>The Guilty Parties Publishers is home to Mark Brandstetter, Ambrosia Key and Zephyr Knight. Crime, fiction, dystopia, young adult, thrillers, monster romance, and more to explore.</p>
+    <div class="row"><a class="btn" href="mailto:theguiltypartiesllc@gmail.com">Email us</a><a class="btn white" href="#mark-brandstetter">Shop the books</a><a class="btn white" href="https://markbrandstetter.eicp.io/" target="_blank" rel="noopener">Mark Brandstetter</a></div>
+  </div>
+  <footer class="mono"><span>© 2026 The Guilty Parties Publishers LLC</span><span>Mark Brandstetter · Ambrosia Key · Zephyr Knight</span></footer>
+</section>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Book details">
+  <div class="bar"><button class="x" id="lbx">Close ✕</button></div>
+  <div class="box">
+    <div class="pic"><img id="lbi" alt=""></div>
+    <div class="txt">
+      <span class="mono" id="lbl"></span>
+      <h3 id="lbt"></h3>
+      <div class="by" id="lbs"></div>
+      <div class="mono tg" id="lbg"></div>
+      <div id="lbd"></div>
+      <div class="mono fm" id="lbf"></div>
+      <div class="row" style="justify-content:flex-start"><a class="btn" id="lbu" href="#" target="_blank" rel="noopener">Buy on Amazon</a></div>
+      <p class="nt" id="lbn"></p>
+    </div>
+  </div>
+</div>
+
+<script>
+  const BOOKS = {"lords": {"title": "LORDS", "sub": "A Novel", "tag": "The cruelest summer of all", "desc": ["Brooklyn, 1996. At Coney Island's Mermaid Parade, Jeremy's eyes lock on the Wonder Wheel, and a plan to rob the host of a \"friendly visit\" takes hold.", "He turned his back on college for the rush. Now he's running with Manny and a crew who treat Coney Island like their own kingdom, until a heist spirals out of control and the night starts sending the bill.", "Manny's fighting to save his father, and sacrificing everything to do it. Mary's heart is a battlefield, torn between love and loyalty. And Paulie, desperate for revenge, drags a rogue cop into the chaos, threatening what little these kids have left.", "One summer. One job. Everything they think they own.", "LORDS is a wild, razor-tongued, big-hearted ride through a Brooklyn that doesn't exist anymore. The jokes land like sucker punches, and every kid on the block is sure he's untouchable. Right up until he isn't."], "note": "Strong language, violence, drug use, police corruption, addiction and grief.", "formats": "Kindle · Paperback · Hardcover", "status": "Available now", "url": "https://www.amazon.com/dp/B0CKM3QRM3", "label": "Crime · Dark comedy · Brooklyn 1996", "author": "Mark Brandstetter"}, "clowntown": {"title": "Clown Town", "sub": "The Cardale Ordinances · Origin Story", "tag": "Would you paint your face to belong?", "desc": ["In Clown Town, everyone wears the make-up. Every man. Every woman. Every child. Same colors. Same grin. Same silence. It is the price of belonging to the most perfect place there is. No one asks why. No one breaks the pattern.", "Until sixth-grader Jill looks up and sees it. A man at a window. No paint. No grin. No mask. A Plain Face.", "One glimpse cracks her perfect world in half.", "No one believes her. No one wants to. But Jill needs the truth, and following the man pulls her through the town's quiet machinery: a face-hating shopkeeper, streetlights blinking in code, and a roaming Clown Gang that enforces the one unspoken law. Wear the face, or disappear.", "A short, fast read. The origin of The Cardale Ordinances."], "note": "", "formats": "Kindle · Paperback", "status": "Second edition", "url": "https://www.amazon.com/dp/B0HS687HYF", "label": "Dystopian short story", "author": "Mark Brandstetter"}, "facerule": {"title": "The Face Rule", "sub": "The Cardale Ordinances · Book One", "tag": "Your face is your absolution.", "desc": ["Jill Adebayo works in Narrative Integrity. When yesterday's records disagree with today's, she fixes yesterday. It's a respectable job in a town where your face decides which doors open and who comes knocking.", "Then a routine visit leaves a man dead. The official assessment carries Jill's name. She never submitted it.", "Before he was taken, he told her about a boy without a face. Jill remembers that boy. She was eleven when she saw him, and the authorities made her deny he existed.", "Now Jack has a citizen file. It was created six days ago, with no source and an entire history already filled in. All it needs is Jill's confirmation.", "To find him, she must return to the neighborhood they demolished and the memories they taught her to distrust. Ordinant Cardale is watching. Every search goes on her record, and her record is already being used against her.", "Jill knows how easily a missing person becomes an empty chair, a cropped photograph, a question nobody remembers asking. She's approved those changes herself.", "They've already rewritten her childhood. This time, they want her to help."], "note": "", "formats": "Kindle · Paperback", "status": "Available now", "url": "https://www.amazon.com/dp/B0GCPWPV2S", "label": "Literary dystopia", "author": "Mark Brandstetter"}, "heartland": {"title": "The Heartland Menagerie", "sub": "A Novel", "tag": "", "desc": ["Pinkerton, 1989. The whole town turns out for the Christmas Parade, every face lifted toward the floats. Nobody sees Charlie \"Toby\" Maynard vanish into the crowd. That's the point. Toby is a nobody.", "For three weeks, he belongs to them. The hustlers and the drag queens. The dealers and the runaways. The angels and the demons. The orphans and outcasts Pinkerton swept out of sight and swore never existed. They beat him. They break him. They teach him exactly what a nobody is worth.", "Every small town keeps a secret in the dark. Pinkerton's has a name.", "They are the children of the heartland.", "And the show has only just begun."], "note": "", "formats": "", "status": "Coming Nov 2027", "url": "", "label": "Coming November 2027", "author": "Mark Brandstetter"}, "frantic": {"title": "The Frantic House", "sub": "A Novel", "tag": "Something is fixing the Frantic House.", "desc": ["At 3:47 AM, the boiler screams. By morning it's dead, scrubbed cleaner than the day it was installed, and something in the pipes knows seventeen-year-old Lena Morrow's name.", "Lena has been the secret super of 247 West Crane Street since her father went down to the basement two years ago and never came back up. She forges his signature on school forms. She knows where every shutoff is. And she's noticed what nobody else has: the loud tenants are disappearing. The kids on nine. The polka at midnight. The old woman with the rosary. Their apartments are left spotless, their things perfectly arranged, as if no one ever lived there at all.", "Something under the Frantic House is renovating it, one tenant at a time. It has a white door, a century of shelves, and a jar with Lena's name already on the label.", "To bring her neighbors home, Lena needs a crew nobody would choose: a girl with a baseball bat who refuses to be quiet, a fourteen-year-old who can hear the building talk, and a retired cop still haunted by the boy he didn't save. And she has until midnight, when the whole building goes up for sale.", "A YA horror thriller about found family, a city that wants its noisy people gone, and the ones who refuse to be erased.", "Keep making noise."], "note": "", "formats": "Kindle · Paperback", "status": "Available now", "url": "https://www.amazon.com/dp/B0G8YSHL8T", "label": "YA horror thriller", "author": "Ambrosia Key"}, "daredevil": {"title": "DARE.DEVIL", "sub": "A Thriller", "tag": "Keep climbing.", "desc": ["Six months ago, Mia Reyes's brother Tommy fell from the water tower. The police called it misadventure. The town called it an accident.", "Then Mia finds the chat. Dare Devil. A leaderboard, a pile of crypto, and twenty-three kids with \"Completed: Accidental\" next to their names. Tommy reached number one.", "Mia joins under a name nobody would connect to her. The Architect knows exactly who she is anyway.", "Welcome, Mia Reyes. You're ranked forty-seven. Keep climbing."], "note": "Contains suicide, self-harm, violence and strong language.", "formats": "Kindle · Paperback", "status": "Available now", "url": "https://www.amazon.com/dp/B0GPGWL2TQ", "label": "YA thriller", "author": "Ambrosia Key"}, "diary": {"title": "The Girl in the Diary", "sub": "A Novel", "tag": "The diary started writing back.", "desc": ["Amelia Vale finds a missing girl's diary in the attic of her new house.", "The last entry is dated June 18, 2002. Two days later, Maggie Hawthorne vanished, and Calder never found her.", "So Amelia does something stupid. She writes a question in the margin, in pencil, and falls asleep on the book. In the morning, there's an answer. In Maggie's handwriting.", "The diary keeps writing back. It knows things nobody told it. It warns her about a kind man. Every night Amelia locks her bedroom door, and every morning the key is still turned on her side.", "Then she climbs behind the tarp at the end of the attic and finds a wall of photographs. Girls going back forty years. A girl who looks exactly like her. And her own bedroom window, photographed last week.", "Whoever is writing back isn't the most dangerous one in Calder."], "note": "Contains themes of abduction and violence. Ages 14 and up.", "formats": "Kindle · Paperback", "status": "Available now", "url": "https://www.amazon.com/dp/B0G9B1YDTS", "label": "YA crime thriller · Cold case", "author": "Ambrosia Key"}, "satyre": {"title": "EAU DE SATYRE", "sub": "Base Notes · Book One", "tag": "He's the secret ingredient.", "desc": ["Nell Ashby has the best nose in the business and a career Paris burned to the ground for a theft she didn't commit. So when the mysterious house of Maison Arcadia offers her a job finding the base note in PANIC, the cologne every man in Manhattan is fighting to buy, she doesn't ask questions.", "Then she meets the ingredient.", "Horns. Hooves. A scar from shoulder to ribs. His name is Kastor, he leads a hidden herd of satyrs on an estate in upstate New York, and PANIC is made from his sweat.", "Satyr musk takes the brakes off whatever a human already wants. So Kastor lives by one rule. He will never touch anyone who is breathing him in.", "Every yes has to happen upwind."], "note": "Spice level 5 of 5. Explicit, consent-forward scenes. For readers 18 and up. Complete standalone with a happily ever after.", "formats": "Kindle · Paperback", "status": "Available now", "url": "https://www.amazon.com/dp/B0HPY57PSK", "label": "Satyr monster romance · 18+", "author": "Zephyr Knight"}, "raptor": {"title": "EAU DE RAPTOR", "sub": "Base Notes · Book Two", "tag": "Throat's yours.", "desc": ["Dot Wexler can't smell a thing. Never could. That's why she's the only chemist who can walk into Talon Athletic Club in two masks and keep her head.", "The family that runs it isn't human. Feathers when they fight. Claws when they want. And a fine gray down coming off their skin that makes people stop being afraid. For four hours.", "Rook Mercer is the head of the family. He brings her dead fish. He builds nests in his sleep. Every frightened woman he's ever wanted has run.", "Dot is terrified of him. So she writes down exactly what she wants, signs it, and takes off the masks."], "note": "Spice level 5 of 5. Explicit, consent-forward scenes. For readers 18 and up. Follows Dot from EAU DE SATYRE and ends with a happily ever after.", "formats": "Kindle", "status": "Pre-order · January 21, 2027", "url": "https://www.amazon.com/dp/B0HH8J647H", "label": "Raptor monster romance · 18+", "author": "Zephyr Knight"}, "rem": {"title": "The REM Extraction Clinic", "sub": "A Sleep Paralysis Demon Romance", "tag": "You burn things, little match.", "desc": ["Five thousand dollars for six hours on her back. She can't move. He can.", "Vesper Cole spent six years cleaning up after a billionaire who apologized for everything. Then she put his secrets on a twenty-foot screen at his in-laws' anniversary party and dropped a lit matchbook through the sunroof of his Aston Martin.", "Now she owes him $240,000. The only job that pays like that is four floors under Tribeca.", "The REM Extraction Clinic needs a woman on the table in Room 4. The drip paralyzes her. The light goes red. And the thing in the corner comes out of the wall.", "Malakor has been locked under the city since 1974. He can hear her think, and he likes what she thinks. But he won't give her everything. Not until she asks for it awake, sober, and out loud."], "note": "Spice level 5 of 5. Explicit scenes. For readers 18 and up. Content note: consensual non-consent within a paid arrangement, restraint and paralysis, violence. A standalone with a happily ever after.", "formats": "Kindle", "status": "Coming soon", "url": "", "label": "Demon romance · 18+", "author": "Zephyr Knight"}};
+  const $ = id => document.getElementById(id);
+  const lb = $('lb');
+  const imgFor = k => (document.querySelector('[data-b="' + k + '"] img') || {}).src;
+  const open = k => {
+    const b = BOOKS[k]; if (!b) return;
+    $('lbi').src = imgFor(k); $('lbi').alt = b.title + ' cover';
+    $('lbl').textContent = b.label; $('lbt').textContent = b.title;
+    $('lbs').textContent = b.sub + ' · ' + b.author; $('lbg').textContent = b.tag; $('lbg').style.display = b.tag ? '' : 'none'; $('lbd').style.marginTop = b.tag ? '' : '20px';
+    $('lbd').innerHTML = ''; b.desc.forEach(t => { const p = document.createElement('p'); p.className = 'd'; p.textContent = t; $('lbd').appendChild(p); });
+    $('lbf').textContent = b.formats ? b.formats + ' · ' + b.status : b.status; $('lbf').style.display = (b.url || b.formats) ? '' : 'none';
+    $('lbu').href = b.url || '#'; $('lbu').style.display = b.url ? '' : 'none'; $('lbu').textContent = b.status.startsWith('Pre') ? 'Pre-order on Amazon' : 'Buy on Amazon';
+    $('lbn').textContent = b.note; $('lbn').style.display = b.note ? '' : 'none';
+    lb.classList.add('on'); lb.scrollTop = 0; $('lbx').focus();
+  };
+  const shut = () => lb.classList.remove('on');
+  document.querySelectorAll('[data-b]').forEach(a => a.addEventListener('click', e => { e.preventDefault(); open(a.dataset.b); }));
+  $('lbx').addEventListener('click', shut);
+  lb.addEventListener('click', e => { if (e.target === lb) shut(); });
+  addEventListener('keydown', e => { if (e.key === 'Escape') shut(); });
+
+
+  // Safari and iPhone can't stream the self-hosted trailer, so they get the Drive player with one tab per book
+  (() => {
+    const ua = navigator.userAgent, apple = /iP(hone|ad|od)/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+    const safari = /^((?!chrome|chromium|crios|fxios|edg|android).)*safari/i.test(ua);
+    const useDrive = apple || safari || /[?&]drive=1/.test(location.search);
+    if (!useDrive) return;
+    const v = document.getElementById('tv'), f = document.getElementById('tf'), tabs = document.getElementById('ttabs');
+    v.remove(); f.hidden = false; tabs.hidden = false; document.getElementById('tlist').textContent = 'Brand film';
+    const play = b => { tabs.querySelectorAll('button').forEach(x => x.classList.toggle('on', x === b)); f.src = 'https://drive.google.com/file/d/' + b.dataset.d + '/preview'; document.getElementById('tlist').textContent = b.textContent; };
+    tabs.querySelectorAll('button').forEach(b => b.addEventListener('click', () => play(b)));
+    play(tabs.querySelector('button'));
+  })();
+  // deep links: guiltypartiespublishers.eicp.io/#lords opens that book
+  const fromHash = () => { const k = decodeURIComponent(location.hash.slice(1)); if (BOOKS[k]) { const c = document.querySelector('[data-b="' + k + '"]'); if (c) c.scrollIntoView({block:'center'}); open(k); } };
+  addEventListener('hashchange', fromHash); setTimeout(fromHash, 400);
+  // fit hero type: as large as fits width and height
+  const fit = () => {
+    const h = document.querySelector('.hero-word'); h.style.setProperty('--fs','100px');
+    const w = Math.max(...[...h.querySelectorAll('.big')].map(s => s.getBoundingClientRect().width));
+    const mob = innerWidth < 820;
+    let fs = 100 * innerWidth * (mob ? .92 : .56) / w;
+    fs = Math.min(fs, mob ? innerHeight * .19 : (innerHeight - 330) / 1.42);
+    h.style.setProperty('--fs', fs + 'px');
+  };
+  document.fonts ? document.fonts.ready.then(fit) : fit(); addEventListener('resize', fit); fit();
+
+  // hero carousel
+  const slides = [...document.querySelectorAll('#hero img')];
+  let i = 0, timer;
+  const syncBuy = () => { const b = BOOKS[slides[i].dataset.k], a = $('herobuy'); if (b && b.url) { a.href = b.url; a.textContent = (b.status.startsWith('Pre') ? 'Pre-order ' : 'Buy ') + b.title + ' on Amazon'; a.classList.remove('is-soon'); a.removeAttribute('aria-disabled'); } else { a.removeAttribute('href'); a.textContent = 'Coming Soon'; a.classList.add('is-soon'); a.setAttribute('aria-disabled', 'true'); } a.hidden = false; };
+  const show = n => { slides[i].classList.remove('on'); i = (n + slides.length) % slides.length; slides[i].classList.add('on'); $('nowt').textContent = BOOKS[slides[i].dataset.k].title; syncBuy(); };
+  syncBuy();
+  const auto = () => { clearInterval(timer); timer = setInterval(() => show(i + 1), 3800); };
+  $('hero').addEventListener('click', e => { e.preventDefault(); open(slides[i].dataset.k); });
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) auto();
+
+  const nav = document.querySelector('nav'), mb = document.querySelector('.menu');
+  mb.addEventListener('click', () => mb.setAttribute('aria-expanded', nav.classList.toggle('open')));
+  nav.querySelectorAll('ul a').forEach(a => a.addEventListener('click', () => { nav.classList.remove('open'); mb.setAttribute('aria-expanded', 'false'); }));
+  const io = new IntersectionObserver(es => es.forEach(e => e.isIntersecting && e.target.classList.add('in')), { threshold: .15 });
+  document.querySelectorAll('section').forEach(s => io.observe(s));
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    addEventListener('pointermove', e => {
+      const x = (e.clientX / innerWidth - .5) * 14, y = (e.clientY / innerHeight - .5) * -10;
+      document.querySelectorAll('.book3d').forEach(o => { o.style.setProperty('--mx', x + 'deg'); o.style.setProperty('--my', y + 'deg'); });
+    });
+  }
+</script>
+</body></html>
