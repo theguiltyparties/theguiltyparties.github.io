@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://guiltypartiespublishers.eicp.io/sitemap.xml
+Sitemap: https://theguiltyparties.com/sitemap.xml
